@@ -11,6 +11,12 @@
   <br />
 
   <a href="https://github.com/praneeth1724">
+    <img src="./assets/avatar.svg" alt="Praneeth (@praneeth1724) animated cyber avatar" width="175" height="175" />
+  </a>
+
+  <br />
+
+  <a href="https://github.com/praneeth1724">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1100&color=00F5D4&center=true&vCenter=true&width=640&height=36&lines=B.Tech+CSE+(Cybersecurity)+Student;Networking+%26+Linux+Home+Lab+Builder;Python+Full-Stack+Developer;Aspiring+Cybersecurity+Engineer" alt="Typing Subtitle" />
   </a>
 
@@ -21,21 +27,21 @@
 
   <br /><br />
 
-  <!-- Social & Contact Badges (replace placeholder URLs marked with YOUR-*) -->
+  <!-- Social & Contact Badges -->
   <a href="https://github.com/praneeth1724">
     <img src="https://img.shields.io/badge/GitHub-praneeth1724-0D1117?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=161B22" alt="GitHub" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn (Placeholder)" />
+  <a href="https://www.linkedin.com/in/praneeth1724">
+    <img src="https://img.shields.io/badge/LinkedIn-praneeth1724-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://YOUR-PORTFOLIO.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Site-0D1117?style=for-the-badge&logo=vercel&logoColor=39FF14&labelColor=161B22" alt="Portfolio (Placeholder)" />
+  <a href="https://praneeth1704.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-praneeth1704.netlify.app-0D1117?style=for-the-badge&logo=netlify&logoColor=39FF14&labelColor=161B22" alt="Portfolio" />
   </a>
   &nbsp;
-  <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5D4&labelColor=161B22" alt="Email (Placeholder)" />
+  <a href="mailto:praneethmariyala17@gmail.com">
+    <img src="https://img.shields.io/badge/Email-praneethmariyala17@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5D4&labelColor=161B22" alt="Email" />
   </a>
 
 </div>
