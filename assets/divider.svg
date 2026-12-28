@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24" role="img" aria-label="Cyber divider line">
+  <defs>
+    <linearGradient id="divGrad" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="980" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#39FF14" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#39FF14" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style><![CDATA[
+    .packet {
+      stroke-dasharray: 56 960;
+      animation: glide 3.8s linear infinite;
+    }
+    .reticle {
+      animation: pulse 2.6s ease-in-out infinite;
+    }
+    @keyframes glide {
+      0% { stroke-dashoffset: 1016; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+  ]]></style>
+  <rect x="20" y="11" width="960" height="2" rx="1" fill="url(#divGrad)"/>
+  <line class="packet" x1="20" y1="12" x2="980" y2="12" stroke="#00F5D4" stroke-width="2.6" stroke-linecap="round" filter="url(#divGlow)"/>
+  <g class="reticle">
+    <polygon points="500,5 507,12 500,19 493,12" fill="#0D1117" stroke="#00F5D4" stroke-width="1.6" filter="url(#divGlow)"/>
+    <circle cx="500" cy="12" r="2" fill="#39FF14"/>
+  </g>
+</svg>
