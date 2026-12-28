@@ -143,12 +143,14 @@
   <!-- Row 1 -->
   <tr>
     <td width="50%" valign="top">
-      <h3>🖥️ Self-Hosted Private Cloud &amp; Home Lab</h3>
+      <h3>🖥️ <a href="https://github.com/praneeth1724/self-hosted-private-cloud">Self-Hosted Private Cloud &amp; Home Lab</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-Self--Hosted_%2F_Local_Lab-0D1117?style=flat-square&labelColor=161B22&color=39FF14" alt="Self-Hosted / Local Lab" />
+        <a href="https://github.com/praneeth1724/self-hosted-private-cloud">
+          <img src="https://img.shields.io/badge/Repo-self--hosted--private--cloud-0D1117?style=flat-square&logo=github&logoColor=39FF14&labelColor=161B22&color=39FF14" alt="Self-Hosted Private Cloud Repository" />
+        </a>
       </p>
       <p>
-        Repurposed legacy Dell hardware into a secure personal cloud running <b>Ubuntu Server</b>, <b>Nextcloud (Snap)</b>, a <b>Tailscale mesh VPN</b>, and strict <b>UFW firewall</b> rules locking inbound traffic exclusively to the private tunnel.
+        Repurposed legacy Dell hardware (built-in battery UPS) into a <b>1.63 TB three-tier</b> personal cloud running <b>Ubuntu Server LTS</b>, <b>Nextcloud v35.0.3.2 (Snap)</b>, <b>Tailscale WireGuard VPN</b>, and strict <b>UFW</b> rules (<code>default deny</code>) — <b>90+ days uptime</b> at ~853 MB idle RAM.
       </p>
       <p>
         <b>Stack:</b> <code>Ubuntu Server</code> · <code>Nextcloud</code> · <code>Tailscale</code> · <code>UFW</code>
