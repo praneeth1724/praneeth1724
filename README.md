@@ -143,7 +143,7 @@
   <!-- Row 1 -->
   <tr>
     <td width="50%" valign="top">
-      <h3>🖥️ <a href="https://github.com/praneeth1724/self-hosted-private-cloud">Self-Hosted Private Cloud &amp; Home Lab</a></h3>
+      <h3> <a href="https://github.com/praneeth1724/self-hosted-private-cloud">Self-Hosted Private Cloud &amp; Home Lab</a></h3>
       <p>
         <a href="https://github.com/praneeth1724/self-hosted-private-cloud">
           <img src="https://img.shields.io/badge/Repo-self--hosted--private--cloud-0D1117?style=flat-square&logo=github&logoColor=39FF14&labelColor=161B22&color=39FF14" alt="Self-Hosted Private Cloud Repository" />
@@ -157,7 +157,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🗺️ <a href="https://github.com/praneeth1724/V3questmap">Quest Map (v3)</a></h3>
+      <h3><a href="https://github.com/praneeth1724/V3questmap">Quest Map (v3)</a></h3>
       <p>
         <a href="https://github.com/praneeth1724/V3questmap">
           <img src="https://img.shields.io/badge/Repo-praneeth1724%2FV3questmap-0D1117?style=flat-square&logo=github&logoColor=00F5D4&labelColor=161B22&color=00F5D4" alt="V3questmap Repository" />
@@ -174,7 +174,7 @@
   <!-- Row 2 -->
   <tr>
     <td width="50%" valign="top">
-      <h3>🖧 Ethernet LAN Examination Portal</h3>
+      <h3> <a href="https://github.com/praneeth1724/college-lab-exam-portal"> Ethernet LAN Examination Portal</h3>
       <p>
         <img src="https://img.shields.io/badge/Status-Private_Repo_%2F_LAN_Lab-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" alt="Private Repo / LAN Lab" />
       </p>
@@ -186,7 +186,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 Study Tracker (<code>study.py</code>)</h3>
+      <h3> Study Tracker (<code>study.py</code>)</h3>
       <p>
         <img src="https://img.shields.io/badge/Status-Private_Repo_%2F_In_Development-0D1117?style=flat-square&labelColor=161B22&color=38BDF8" alt="Private Repo / In Development" />
       </p>
@@ -201,7 +201,7 @@
   <!-- Row 3 -->
   <tr>
     <td width="50%" valign="top">
-      <h3>🧪 Networking &amp; Coding Labs</h3>
+      <h3> Networking &amp; Coding Labs</h3>
       <p>
         <a href="https://github.com/praneeth1724/leetcode_solutions">
           <img src="https://img.shields.io/badge/LeetCode-47_Python_Solutions-0D1117?style=flat-square&logo=github&logoColor=39FF14&labelColor=161B22&color=39FF14" alt="LeetCode Solutions Repository" />
@@ -219,7 +219,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧭 <a href="https://github.com/praneeth1724/map_a_plan">QuestMap Studio (Prototype)</a></h3>
+      <h3> <a href="https://github.com/praneeth1724/map_a_plan">QuestMap Studio (Prototype)</a></h3>
       <p>
         <a href="https://github.com/praneeth1724/map_a_plan">
           <img src="https://img.shields.io/badge/Repo-praneeth1724%2Fmap__a__plan-0D1117?style=flat-square&logo=github&logoColor=00F5D4&labelColor=161B22&color=00F5D4" alt="map_a_plan Repository" />
