@@ -64,7 +64,7 @@
       <h3>Hi, I'm Praneeth 👋</h3>
       <p>
         I'm a <b>B.Tech CSE (Cybersecurity)</b> student at <b>RGM Engineering College (RGMCET)</b> focused on securing real-world networks and systems.<br />
-        I repurpose legacy hardware into <b>self-hosted Linux server infrastructure</b>, build <b>full-stack Python applications</b>, and sharpen fundamentals through hands-on networking labs.<br />
+        I repurposed legacy hardware into <b>self-hosted Linux server infrastructure</b>, build <b>full-stack Python applications</b>, and sharpen fundamentals through hands-on networking labs.<br />
         Currently deepening my mastery in <b>Cisco CCNA</b>, <b>Zero-Trust mesh networking</b>, and <b>algorithmic problem solving</b>.
       </p>
       <p>
@@ -104,7 +104,6 @@
     <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=39FF14&labelColor=161B22" alt="JavaScript" />
     <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=00F5D4&labelColor=161B22" alt="HTML5" />
     <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=38BDF8&labelColor=161B22" alt="CSS3" />
-    <img src="https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=00F5D4&labelColor=161B22" alt="PHP" />
     <img src="https://img.shields.io/badge/DB-SQL-0D1117?style=for-the-badge&labelColor=161B22&color=39FF14" alt="SQL" />
   </p>
 
@@ -112,9 +111,6 @@
   <p>
     <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=00F5D4&labelColor=161B22" alt="FastAPI" />
     <img src="https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=38BDF8&labelColor=161B22" alt="Streamlit" />
-    <img src="https://img.shields.io/badge/Jinja2-0D1117?style=for-the-badge&logo=jinja&logoColor=39FF14&labelColor=161B22" alt="Jinja2" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8&labelColor=161B22" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/SQLite_(WAL)-0D1117?style=for-the-badge&logo=sqlite&logoColor=00F5D4&labelColor=161B22" alt="SQLite WAL" />
     <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=38BDF8&labelColor=161B22" alt="MySQL" />
   </p>
 
